@@ -62,7 +62,7 @@ const gameData = {
     vaultTargetSequence: [0, 2, 1, 3],
 
     // Final Secret Reveal Message
-    finalMessage: "Looks like you figured it out... Now you know kung kinsa ako nabunutan 🎁🎄 Merry Christmas Jas, Mery Christmas! also to Everybody! I wish us all good health and continue to spread joy and alcohol throughout the year! Also imong gift kay naa sud aning unsa bani. Ang yawi kay naa ra ani nila nga daghan kaayo ug yawi.... Usa ray mo gana ani... Good luck!"
+    finalMessage: "Looks like you figured it out... Now you know kung kinsa ako nabunutan 🎁🎄 Merry Christmas Jas, Mery Christmas! also to Everybody! I wish us all good health and continue to spread joy and alcohol throughout the year! Also imong gift kay OVER SA BUDGET LIMIT"
 };
 // =====================================================================
 
